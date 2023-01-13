@@ -1,3 +1,6 @@
+Store Shape for proj
+
+```js
 store = {
   session: {},
   spots: {
@@ -69,3 +72,4 @@ store = {
     },
   },
 };
+```
